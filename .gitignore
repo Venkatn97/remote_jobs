@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+results/jobs_*.json
+results/jobs_*.csv
+results/jobs_latest.json
+results/jobs_latest.csv
+.env
+venv/
